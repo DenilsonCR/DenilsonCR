@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <a href="https://denilsoncr.github.io/?lang=en"><img src="portfolio-btn-en.svg" alt="Visit my portfolio" height="68" /></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Universidad%20Nacional-Costa%20Rica-1c0a0e?style=flat-square" alt="Universidad Nacional de Costa Rica" />
   <img src="https://img.shields.io/badge/7th%20semester-Systems%20Engineering-dc2626?style=flat-square" alt="7th semester" />
   <img src="https://img.shields.io/badge/Diploma-Application%20Programming-1c0a0e?style=flat-square" alt="Diploma" />

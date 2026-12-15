@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <a href="https://denilsoncr.github.io/?lang=es"><img src="portfolio-btn-es.svg" alt="Ver mi portafolio" height="68" /></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Universidad%20Nacional-Costa%20Rica-1c0a0e?style=flat-square" alt="Universidad Nacional de Costa Rica" />
   <img src="https://img.shields.io/badge/7%C2%BA%20semestre-Ingenier%C3%ADa%20en%20Sistemas-dc2626?style=flat-square" alt="7º semestre" />
   <img src="https://img.shields.io/badge/Diplomado-Programaci%C3%B3n%20de%20Aplicaciones-1c0a0e?style=flat-square" alt="Diploma" />
