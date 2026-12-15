@@ -68,5 +68,5 @@ Me enfoco en desarrollo web y bases de datos, y aprendo construyendo proyectos c
 Correo: [denilson.dequech@gmail.com](mailto:denilson.dequech@gmail.com)
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:1c0a0e,100:dc2626&section=footer" alt="" />
+  <img src="footer-es.svg" alt="" width="100%" />
 </p>
