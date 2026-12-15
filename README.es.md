@@ -35,7 +35,7 @@ Me enfoco en desarrollo web y bases de datos, y aprendo construyendo proyectos c
 
 **Bases de datos y herramientas**
 
-<img src="https://skillicons.dev/icons?i=mysql,mariadb,mssql,git,github,vscode&perline=6" alt="Databases and tools" />
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&perline=4" alt="Databases and tools" />
 
 ## Proyectos
 
@@ -49,7 +49,7 @@ Me enfoco en desarrollo web y bases de datos, y aprendo construyendo proyectos c
     <td width="50%" valign="top">
       <h3><a href="https://github.com/DenilsonCR/Proyecto-Bases-Spotify">Réplica de Spotify</a></h3>
       <p>Aplicación web inspirada en Spotify con dos caras: el cliente explora música, arma playlists y elige un plan de suscripción; el administrador gestiona el catálogo y los usuarios y consulta reportes.</p>
-      <img src="https://skillicons.dev/icons?i=java,spring,mssql,html,css" alt="Spotify replica stack" />
+      <img src="https://skillicons.dev/icons?i=java,spring,html,css" alt="Spotify replica stack" />
     </td>
   </tr>
   <tr>
@@ -65,13 +65,6 @@ Me enfoco en desarrollo web y bases de datos, y aprendo construyendo proyectos c
     </td>
   </tr>
 </table>
-
-## Actividad en GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DenilsonCR&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DenilsonCR&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" height="165" />
-</p>
 
 ## Contacto
 

@@ -35,7 +35,7 @@ I focus on web development and databases, and I learn by building complete proje
 
 **Databases and tools**
 
-<img src="https://skillicons.dev/icons?i=mysql,mariadb,mssql,git,github,vscode&perline=6" alt="Databases and tools" />
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&perline=4" alt="Databases and tools" />
 
 ## Projects
 
@@ -49,7 +49,7 @@ I focus on web development and databases, and I learn by building complete proje
     <td width="50%" valign="top">
       <h3><a href="https://github.com/DenilsonCR/Proyecto-Bases-Spotify">Spotify Replica</a></h3>
       <p>Web application inspired by Spotify, with two sides: customers browse music, build playlists and pick a subscription plan; administrators manage the catalog and users and view reports.</p>
-      <img src="https://skillicons.dev/icons?i=java,spring,mssql,html,css" alt="Spotify replica stack" />
+      <img src="https://skillicons.dev/icons?i=java,spring,html,css" alt="Spotify replica stack" />
     </td>
   </tr>
   <tr>
@@ -65,13 +65,6 @@ I focus on web development and databases, and I learn by building complete proje
     </td>
   </tr>
 </table>
-
-## GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DenilsonCR&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DenilsonCR&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" height="165" />
-</p>
 
 ## Contact
 
