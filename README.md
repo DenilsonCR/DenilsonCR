@@ -67,6 +67,12 @@ I focus on web development and databases, and I learn by building complete proje
   </tr>
 </table>
 
+## Contributions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/DenilsonCR/DenilsonCR/output/snake.svg" alt="Contribution graph snake" width="100%" />
+</p>
+
 ## Contact
 
 Email: [denilson.dequech@gmail.com](mailto:denilson.dequech@gmail.com)

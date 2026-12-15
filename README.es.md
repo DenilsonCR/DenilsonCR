@@ -67,6 +67,12 @@ Me enfoco en desarrollo web y bases de datos, y aprendo construyendo proyectos c
   </tr>
 </table>
 
+## Contribuciones
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/DenilsonCR/DenilsonCR/output/snake.svg" alt="Serpiente del gráfico de contribuciones" width="100%" />
+</p>
+
 ## Contacto
 
 Correo: [denilson.dequech@gmail.com](mailto:denilson.dequech@gmail.com)
