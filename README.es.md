@@ -32,7 +32,7 @@ Me enfoco en desarrollo web y bases de datos, y aprendo construyendo proyectos c
 **Bases de datos y herramientas**
 
 <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&perline=4" alt="Databases and tools" />
-<p><img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" /> <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /></p>
+<p><img src="https://img.shields.io/badge/MariaDB-9f1239?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" /> <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /></p>
 
 ## Proyectos
 
