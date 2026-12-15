@@ -1,13 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,100:2563eb&text=Denilson%20Quesada%20Chaves&fontColor=ffffff&fontSize=38&fontAlignY=38&desc=Estudiante%20de%20Ingenier%C3%ADa%20en%20Sistemas%20%7C%20Web%20y%20Bases%20de%20Datos&descAlignY=58&descSize=16&animation=twinkling" alt="Denilson Quesada Chaves" />
+  <img src="banner.svg" alt="Denilson Quesada Chaves" width="100%" />
 </p>
 
 <p align="center">
   <a href="README.md">English</a> &nbsp;|&nbsp; <a href="README.es.md"><b>Español</b></a>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=760&height=48&repeat=true&lines=Hola,+soy+Denilson;Desarrollo+web+full+stack;Bases+de+datos+y+SQL;Proyectos+completos+de+principio+a+fin" alt="Typing animation" />
 </p>
 
 <p align="center">
