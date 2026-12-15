@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-fase-en.svg" alt="Denilson Quesada Chaves" width="100%" />
+  <img src="banner-en.svg" alt="Denilson Quesada Chaves" width="100%" />
 </p>
 
 <p align="center">
