@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330" role="img" aria-label="Denilson Quesada Chaves, Systems Engineering Student, Web and Databases">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0" stop-color="#14070b"/>
       <stop offset="1" stop-color="#0f1e3d"/>
     </linearGradient>
     <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#fca5a5"/>
     </linearGradient>
     <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38bdf8"/>
-      <stop offset="1" stop-color="#3b82f6"/>
+      <stop offset="0" stop-color="#fb7185"/>
+      <stop offset="1" stop-color="#ef4444"/>
     </linearGradient>
-    <radialGradient id="glowA"><stop offset="0" stop-color="#2563eb" stop-opacity=".55"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glowB"><stop offset="0" stop-color="#38bdf8" stop-opacity=".35"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
-    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#93c5fd" opacity=".12"/></pattern>
+    <radialGradient id="glowA"><stop offset="0" stop-color="#dc2626" stop-opacity=".55"/><stop offset="1" stop-color="#dc2626" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowB"><stop offset="0" stop-color="#fb7185" stop-opacity=".35"/><stop offset="1" stop-color="#fb7185" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#fecaca" opacity=".12"/></pattern>
     <clipPath id="win"><rect x="10" y="10" width="900" height="310" rx="16"/></clipPath>
     <clipPath id="c1"><rect x="40" y="70" width="0" height="22"><animate attributeName="width" from="0" to="480" begin="0.4s" dur="1.6s" calcMode="discrete" fill="freeze" values="0;20;40;60;80;100;120;140;160;180;200;220;240;260;280;300;320;340;360;380;400;420;440;480" keyTimes="0;0.0435;0.087;0.13;0.174;0.217;0.26;0.304;0.348;0.391;0.435;0.478;0.52;0.565;0.609;0.652;0.696;0.739;0.783;0.826;0.87;0.913;0.957;1"/></rect></clipPath>
     <clipPath id="c2"><rect x="40" y="188" width="0" height="22"><animate attributeName="width" values="0;40;80;120;160;200;240;280;320" dur="1s" begin="3.2s" calcMode="discrete" fill="freeze"/></rect></clipPath>
   </defs>
   <style>
     text{font-family:"JetBrains Mono","Fira Code",Consolas,"SF Mono",Menlo,"Courier New",monospace}
-    .dim{fill:#7c8db5}
-    .cmd{fill:#38bdf8;font-size:14px;font-weight:700}
-    .ok{fill:#60a5fa;font-size:13px}
+    .dim{fill:#b08a93}
+    .cmd{fill:#fb7185;font-size:14px;font-weight:700}
+    .ok{fill:#f87171;font-size:13px}
     .val{fill:#cbd5e1;font-size:12.5px}
-    .key{fill:#38bdf8;font-size:12.5px;font-weight:700}
+    .key{fill:#fb7185;font-size:12.5px;font-weight:700}
     .fade{opacity:0;animation:fade .6s ease forwards}
     @keyframes fade{to{opacity:1}}
     .cursor{animation:blink 1s steps(1) infinite}
@@ -44,20 +44,20 @@
     <circle class="glow" cx="760" cy="90" r="190" fill="url(#glowA)"/>
     <circle class="glow" cx="140" cy="300" r="170" fill="url(#glowB)" style="animation-delay:-2s"/>
     <rect x="10" y="10" width="900" height="38" fill="#ffffff" opacity=".04"/>
-    <line x1="10" y1="48" x2="910" y2="48" stroke="#93c5fd" stroke-opacity=".15"/>
+    <line x1="10" y1="48" x2="910" y2="48" stroke="#fecaca" stroke-opacity=".15"/>
   </g>
-  <rect x="10.5" y="10.5" width="899" height="309" rx="16" fill="none" stroke="#60a5fa" stroke-opacity=".35"/>
+  <rect x="10.5" y="10.5" width="899" height="309" rx="16" fill="none" stroke="#f87171" stroke-opacity=".35"/>
 
   <circle cx="34" cy="29" r="6" fill="#ff5f57"/><circle cx="54" cy="29" r="6" fill="#febc2e"/><circle cx="74" cy="29" r="6" fill="#28c840"/>
   <text x="100" y="33" class="dim" font-size="12">denilson@una-cr: ~/portfolio</text>
-  <rect x="696" y="17" width="196" height="24" rx="12" fill="#0b1220" stroke="#38bdf8" stroke-opacity=".5"/>
+  <rect x="696" y="17" width="196" height="24" rx="12" fill="#14070b" stroke="#fb7185" stroke-opacity=".5"/>
   <circle cx="712" cy="29" r="4" fill="#22c55e"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
-  <text x="724" y="33" fill="#bae6fd" font-size="11" font-weight="700">UNA · COSTA RICA</text>
+  <text x="724" y="33" fill="#fecdd3" font-size="11" font-weight="700">UNA · COSTA RICA</text>
 
   <text x="40" y="87" class="cmd" clip-path="url(#c1)">$ whoami --user DenilsonCR --uni UNA</text>
 
   <text x="40" y="132" font-size="36" font-weight="800" fill="url(#name)" class="fade" style="animation-delay:2.1s">Denilson Quesada Chaves</text>
-  <text x="40" y="160" font-size="14.5" font-weight="700" fill="#93c5fd" class="fade" style="animation-delay:2.4s">Systems Engineering Student · Web &amp; Databases</text>
+  <text x="40" y="160" font-size="14.5" font-weight="700" fill="#fecaca" class="fade" style="animation-delay:2.4s">Systems Engineering Student · Web &amp; Databases</text>
 
   <text x="40" y="205" class="cmd" clip-path="url(#c2)">$ cat ./stack.env</text>
   <g class="fade" style="animation-delay:4.3s">
@@ -67,28 +67,28 @@
   </g>
   <g class="fade" style="animation-delay:5s">
     <text x="40" y="299" class="ok">denilson@una-cr:~$</text>
-    <rect class="cursor" x="170" y="287" width="9" height="15" fill="#38bdf8"/>
+    <rect class="cursor" x="170" y="287" width="9" height="15" fill="#fb7185"/>
   </g>
 
   <g class="fade" style="animation-delay:1s">
-    <rect x="660" y="64" width="226" height="236" rx="14" fill="#0b1220" fill-opacity=".7" stroke="#60a5fa" stroke-opacity=".4"/>
-    <text x="773" y="90" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="700" letter-spacing="2">PIXEL.DEV_UNIT</text>
+    <rect x="660" y="64" width="226" height="236" rx="14" fill="#14070b" fill-opacity=".7" stroke="#f87171" stroke-opacity=".4"/>
+    <text x="773" y="90" text-anchor="middle" fill="#fb7185" font-size="11" font-weight="700" letter-spacing="2">PIXEL.DEV_UNIT</text>
     <g class="float">
-      <rect x="718" y="106" width="110" height="74" fill="#1e293b" stroke="#475569" stroke-width="3"/>
-      <rect x="726" y="114" width="94" height="58" fill="#0f172a"/>
-      <rect x="732" y="121" width="46" height="5" fill="#38bdf8"/>
-      <rect x="732" y="131" width="68" height="5" fill="#3b82f6"/>
-      <rect x="732" y="141" width="32" height="5" fill="#a5b4fc"/>
-      <rect x="732" y="151" width="56" height="5" fill="#7dd3fc"/>
-      <rect x="732" y="161" width="24" height="5" fill="#60a5fa"/>
-      <rect class="scan" x="726" y="114" width="94" height="3" fill="#7dd3fc" opacity=".25"/>
-      <rect x="762" y="180" width="26" height="10" fill="#334155"/>
-      <rect x="742" y="190" width="66" height="7" fill="#475569"/>
+      <rect x="718" y="106" width="110" height="74" fill="#2a1218" stroke="#6b3a42" stroke-width="3"/>
+      <rect x="726" y="114" width="94" height="58" fill="#1c0a0e"/>
+      <rect x="732" y="121" width="46" height="5" fill="#fb7185"/>
+      <rect x="732" y="131" width="68" height="5" fill="#ef4444"/>
+      <rect x="732" y="141" width="32" height="5" fill="#fda4af"/>
+      <rect x="732" y="151" width="56" height="5" fill="#fca5a5"/>
+      <rect x="732" y="161" width="24" height="5" fill="#f87171"/>
+      <rect class="scan" x="726" y="114" width="94" height="3" fill="#fca5a5" opacity=".25"/>
+      <rect x="762" y="180" width="26" height="10" fill="#4a2229"/>
+      <rect x="742" y="190" width="66" height="7" fill="#6b3a42"/>
       <rect x="834" y="168" width="18" height="16" fill="#e2e8f0"/><rect x="852" y="172" width="5" height="8" fill="#e2e8f0"/>
-      <rect x="836" y="160" width="3" height="6" fill="#7dd3fc" opacity=".6"><animate attributeName="opacity" values=".6;0;.6" dur="2s" repeatCount="indefinite"/></rect>
+      <rect x="836" y="160" width="3" height="6" fill="#fca5a5" opacity=".6"><animate attributeName="opacity" values=".6;0;.6" dur="2s" repeatCount="indefinite"/></rect>
     </g>
     <text x="773" y="226" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="700" letter-spacing="1.5">SEMESTER 7 · SYSTEMS ENG</text>
-    <rect x="700" y="242" width="146" height="9" rx="2" fill="#1e293b"/>
+    <rect x="700" y="242" width="146" height="9" rx="2" fill="#2a1218"/>
     <rect x="700" y="242" width="0" height="9" rx="2" fill="url(#bar)"><animate attributeName="width" from="0" to="104" dur="1.6s" begin="1.6s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
     <text x="773" y="274" text-anchor="middle" class="dim" font-size="10.5">WEB · DATABASES · SYSTEMS</text>
   </g>

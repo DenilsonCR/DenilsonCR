@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Universidad%20Nacional-Costa%20Rica-0f172a?style=flat-square" alt="Universidad Nacional de Costa Rica" />
-  <img src="https://img.shields.io/badge/7%C2%BA%20semestre-Ingenier%C3%ADa%20en%20Sistemas-2563eb?style=flat-square" alt="7º semestre" />
-  <img src="https://img.shields.io/badge/Diplomado-Programaci%C3%B3n%20de%20Aplicaciones-0f172a?style=flat-square" alt="Diploma" />
-  <a href="mailto:denilson.dequech@gmail.com"><img src="https://img.shields.io/badge/Email-denilson.dequech%40gmail.com-2563eb?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Universidad%20Nacional-Costa%20Rica-1c0a0e?style=flat-square" alt="Universidad Nacional de Costa Rica" />
+  <img src="https://img.shields.io/badge/7%C2%BA%20semestre-Ingenier%C3%ADa%20en%20Sistemas-dc2626?style=flat-square" alt="7º semestre" />
+  <img src="https://img.shields.io/badge/Diplomado-Programaci%C3%B3n%20de%20Aplicaciones-1c0a0e?style=flat-square" alt="Diploma" />
+  <a href="mailto:denilson.dequech@gmail.com"><img src="https://img.shields.io/badge/Email-denilson.dequech%40gmail.com-dc2626?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ## Sobre mí
@@ -68,5 +68,5 @@ Me enfoco en desarrollo web y bases de datos, y aprendo construyendo proyectos c
 Correo: [denilson.dequech@gmail.com](mailto:denilson.dequech@gmail.com)
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0f172a,100:2563eb&section=footer" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:1c0a0e,100:dc2626&section=footer" alt="" />
 </p>
