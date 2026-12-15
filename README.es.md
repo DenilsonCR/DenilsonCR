@@ -19,6 +19,10 @@ Soy estudiante de Ingeniería en Sistemas en la **Universidad Nacional de Costa 
 
 Me enfoco en desarrollo web y bases de datos, y aprendo construyendo proyectos completos de principio a fin: desde el modelo de datos hasta la interfaz.
 
+## Trayectoria
+
+<img src="timeline-es.svg" alt="Línea de tiempo de mi trayectoria" width="100%" />
+
 ## Tecnologías
 
 **Backend**

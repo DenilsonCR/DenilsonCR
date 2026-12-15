@@ -19,6 +19,10 @@ I am a Systems Engineering student at the **Universidad Nacional de Costa Rica**
 
 I focus on web development and databases, and I learn by building complete projects from start to finish: from the data model to the interface.
 
+## Journey
+
+<img src="timeline-en.svg" alt="Journey timeline" width="100%" />
+
 ## Tech stack
 
 **Backend**
