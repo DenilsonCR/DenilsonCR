@@ -77,6 +77,8 @@ Me enfoco en desarrollo web y bases de datos, y aprendo construyendo proyectos c
 
 Correo: [denilson.dequech@gmail.com](mailto:denilson.dequech@gmail.com)
 
+Portafolio: [denilsoncr.github.io](https://denilsoncr.github.io/?lang=es)
+
 <p align="center">
   <img src="footer-es.svg" alt="" width="100%" />
 </p>
