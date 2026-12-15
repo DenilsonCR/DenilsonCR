@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,100:2563eb&text=Denilson%20Quesada%20Chaves&fontColor=ffffff&fontSize=38&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Web%20and%20Databases&descAlignY=58&descSize=16&animation=fadeIn" alt="Denilson Quesada Chaves" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,100:2563eb&text=Denilson%20Quesada%20Chaves&fontColor=ffffff&fontSize=38&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Web%20and%20Databases&descAlignY=58&descSize=16&animation=twinkling" alt="Denilson Quesada Chaves" />
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=2563EB&center=true&vCenter=true&width=560&lines=Full+stack+web+development;Databases+and+SQL;Building+complete+projects+end+to+end" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=760&height=48&repeat=true&lines=Hello,+I'm+Denilson;Full+stack+web+development;Databases+and+SQL;Building+complete+projects+end+to+end" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -36,6 +36,9 @@ I focus on web development and databases, and I learn by building complete proje
 **Databases and tools**
 
 <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&perline=4" alt="Databases and tools" />
+<br />
+<img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
 
 ## Projects
 
