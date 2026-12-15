@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" role="img" aria-label="Denilson Quesada Chaves, estudiante de Ingeniería en Sistemas, desarrollo web y bases de datos">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12040a"/><stop offset=".5" stop-color="#2e0812"/><stop offset="1" stop-color="#1a0508"/></linearGradient>
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="-600" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#ffe4e6"/><stop offset=".4" stop-color="#fb7185"/><stop offset=".7" stop-color="#fdba74"/><stop offset="1" stop-color="#ffe4e6"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1100 0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="planet" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#fda4af"/><stop offset=".45" stop-color="#e11d48"/><stop offset="1" stop-color="#3b0a14"/></radialGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#e11d48" stop-opacity=".45"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f97316" stop-opacity="0"/><stop offset=".5" stop-color="#fb7185"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></linearGradient>
+    <clipPath id="frame"><rect x="6" y="6" width="908" height="288" rx="26"/></clipPath>
+  </defs>
+  <style>
+    .serif{font-family:Georgia,"Palatino Linotype",Palatino,"Times New Roman",serif}
+    .sans{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}
+    .in{opacity:0;animation:in .9s cubic-bezier(.2,.8,.2,1) forwards}
+    @keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    .draw{stroke-dasharray:520;stroke-dashoffset:520;animation:draw 1.5s .8s ease forwards}
+    @keyframes draw{to{stroke-dashoffset:0}}
+  </style>
+  <rect x="6" y="6" width="908" height="288" rx="26" fill="url(#bg)"/>
+  <g clip-path="url(#frame)">
+    <ellipse cx="460" cy="104" rx="420" ry="110" fill="url(#glow)"><animate attributeName="ry" values="100;120;100" dur="6s" repeatCount="indefinite"/></ellipse>
+    <path d="M-230,272 q57.5,-9 115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0" fill="none" stroke="#fb7185" stroke-opacity="0.5" stroke-width="1.3"><animateTransform attributeName="transform" type="translate" from="0 0" to="230 0" dur="9s" repeatCount="indefinite"/></path><path d="M-230,280 q57.5,-7 115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0" fill="none" stroke="#f97316" stroke-opacity="0.4" stroke-width="1.1"><animateTransform attributeName="transform" type="translate" from="0 0" to="230 0" dur="13s" repeatCount="indefinite"/></path><path d="M-230,288 q57.5,-9 115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0 t115,0" fill="none" stroke="#fecdd3" stroke-opacity="0.22" stroke-width="1"><animateTransform attributeName="transform" type="translate" from="0 0" to="230 0" dur="17s" repeatCount="indefinite"/></path>
+  </g>
+  <rect x="6.5" y="6.5" width="907" height="287" rx="26" fill="none" stroke="#fb7185" stroke-opacity=".3"/>
+
+  <g fill="none" stroke="#fda4af" stroke-opacity=".28">
+    <ellipse cx="460" cy="104" rx="230" ry="24"/><ellipse cx="460" cy="104" rx="320" ry="38" stroke-dasharray="3 7"/><ellipse cx="460" cy="104" rx="410" ry="52"/>
+  </g>
+  <circle cx="460" cy="104" r="56" fill="url(#planet)" opacity=".38"/>
+  <circle cx="460" cy="104" r="56" fill="none" stroke="#fecdd3" stroke-opacity=".25"><animate attributeName="r" values="56;66;56" dur="4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".3;0;.3" dur="4s" repeatCount="indefinite"/></circle>
+<g><animateMotion dur="18s" begin="0s" repeatCount="indefinite" path="M690,104 a230,24 0 1,1 -460,0 a230,24 0 1,1 460,0"/><rect x="-20.0" y="-11" width="40" height="22" rx="11" fill="#14070b" stroke="#fb7185" stroke-opacity=".85"/><text class="sans" x="0" y="4" text-anchor="middle" fill="#fb7185" font-size="11" font-weight="700">SQL</text></g>
+<g><animateMotion dur="18s" begin="-9s" repeatCount="indefinite" path="M690,104 a230,24 0 1,1 -460,0 a230,24 0 1,1 460,0"/><rect x="-12.0" y="-11" width="24" height="22" rx="11" fill="#14070b" stroke="#fda4af" stroke-opacity=".85"/><text class="sans" x="0" y="4" text-anchor="middle" fill="#fda4af" font-size="11" font-weight="700">C</text></g>
+<g><animateMotion dur="30s" begin="-4s" repeatCount="indefinite" path="M780,104 a320,38 0 1,1 -640,0 a320,38 0 1,1 640,0"/><rect x="-20.0" y="-11" width="40" height="22" rx="11" fill="#14070b" stroke="#fdba74" stroke-opacity=".85"/><text class="sans" x="0" y="4" text-anchor="middle" fill="#fdba74" font-size="11" font-weight="700">PHP</text></g>
+<g><animateMotion dur="30s" begin="-14s" repeatCount="indefinite" path="M780,104 a320,38 0 1,1 -640,0 a320,38 0 1,1 640,0"/><rect x="-16.0" y="-11" width="32" height="22" rx="11" fill="#14070b" stroke="#fde047" stroke-opacity=".85"/><text class="sans" x="0" y="4" text-anchor="middle" fill="#fde047" font-size="11" font-weight="700">JS</text></g>
+<g><animateMotion dur="30s" begin="-24s" repeatCount="indefinite" path="M780,104 a320,38 0 1,1 -640,0 a320,38 0 1,1 640,0"/><rect x="-24.0" y="-11" width="48" height="22" rx="11" fill="#14070b" stroke="#f87171" stroke-opacity=".85"/><text class="sans" x="0" y="4" text-anchor="middle" fill="#f87171" font-size="11" font-weight="700">Java</text></g>
+<g><animateMotion dur="44s" begin="-7s" repeatCount="indefinite" path="M870,104 a410,52 0 1,1 -820,0 a410,52 0 1,1 820,0"/><rect x="-20.0" y="-11" width="40" height="22" rx="11" fill="#14070b" stroke="#fb923c" stroke-opacity=".85"/><text class="sans" x="0" y="4" text-anchor="middle" fill="#fb923c" font-size="11" font-weight="700">Vue</text></g>
+<g><animateMotion dur="44s" begin="-22s" repeatCount="indefinite" path="M870,104 a410,52 0 1,1 -820,0 a410,52 0 1,1 820,0"/><rect x="-28.0" y="-11" width="56" height="22" rx="11" fill="#14070b" stroke="#fecdd3" stroke-opacity=".85"/><text class="sans" x="0" y="4" text-anchor="middle" fill="#fecdd3" font-size="11" font-weight="700">React</text></g>
+<g><animateMotion dur="44s" begin="-37s" repeatCount="indefinite" path="M870,104 a410,52 0 1,1 -820,0 a410,52 0 1,1 820,0"/><rect x="-24.0" y="-11" width="48" height="22" rx="11" fill="#14070b" stroke="#fcd34d" stroke-opacity=".85"/><text class="sans" x="0" y="4" text-anchor="middle" fill="#fcd34d" font-size="11" font-weight="700">Node</text></g>
+
+  <g class="in sans" style="animation-delay:.2s"><text x="460" y="34" text-anchor="middle" fill="#fdba74" font-size="12.5" font-weight="700" letter-spacing="6">HOLA, SOY</text></g>
+  <g class="in serif" style="animation-delay:.45s">
+    <text x="460" y="124" text-anchor="middle" fill="url(#shine)" stroke="#12040a" stroke-width="7" stroke-linejoin="round" paint-order="stroke" font-size="60" font-weight="700">Denilson <tspan font-style="italic" font-weight="400">Quesada Chaves</tspan></text>
+  </g>
+  <path class="draw" d="M200 146 H720" stroke="url(#rule)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <g class="in sans" style="animation-delay:1.2s" text-anchor="middle">
+    <text x="460" y="184" fill="#ffe4e6" font-size="19" font-weight="600">Estudiante de Ingeniería en Sistemas</text>
+    <text x="460" y="206" fill="#fda4af" font-size="14.5">Desarrollo web y bases de datos</text>
+  </g>
+  <g class="in sans" style="animation-delay:1.7s">
+    <text x="460" y="244" text-anchor="middle" fill="#fecdd3" font-size="11.5" font-weight="700" letter-spacing="2">UNA · COSTA RICA<tspan dx="16" fill="#fb7185">/</tspan><tspan dx="16">7.º SEMESTRE</tspan><tspan dx="16" fill="#fb7185">/</tspan><tspan dx="16">DIPLOMADO EN PROGRAMACIÓN</tspan></text>
+  </g>
+</svg>
