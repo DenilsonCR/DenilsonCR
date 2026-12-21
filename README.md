@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-en.svg" alt="Denilson Quesada Chaves" width="100%" />
+  <img src="banner-globe-en.svg" alt="Denilson Quesada Chaves" width="100%" />
 </p>
 
 <p align="center">
@@ -43,6 +43,16 @@ I focus on web development and databases, and I learn by building complete proje
 <p><img src="https://img.shields.io/badge/MariaDB-9f1239?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" /> <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /></p>
 
 ## Projects
+
+<p align="center">
+  <a href="https://tecnocasascr.com"><img src="https://raw.githubusercontent.com/DenilsonCR/tecnocasas-cr/main/docs/home.png" alt="Tecno Casas home page" width="100%" /></a>
+</p>
+
+### [Tecno Casas](https://github.com/DenilsonCR/tecnocasas-cr)
+
+Real estate platform for houses and farms in Costa Rica, live at [tecnocasascr.com](https://tecnocasascr.com). Visitors search, save favorites, compare properties and contact the agency on WhatsApp, in Spanish or English and with prices in colones and dollars. The owner publishes from a private admin panel, and every push runs the tests and deploys to production.
+
+<img src="https://skillicons.dev/icons?i=laravel,php,mysql,vite,githubactions" alt="Tecno Casas stack" />
 
 <table>
   <tr>

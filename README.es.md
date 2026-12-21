@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-es.svg" alt="Denilson Quesada Chaves" width="100%" />
+  <img src="banner-globe-es.svg" alt="Denilson Quesada Chaves" width="100%" />
 </p>
 
 <p align="center">
@@ -43,6 +43,16 @@ Me enfoco en desarrollo web y bases de datos, y aprendo construyendo proyectos c
 <p><img src="https://img.shields.io/badge/MariaDB-9f1239?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" /> <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /></p>
 
 ## Proyectos
+
+<p align="center">
+  <a href="https://tecnocasascr.com"><img src="https://raw.githubusercontent.com/DenilsonCR/tecnocasas-cr/main/docs/home.png" alt="Página de inicio de Tecno Casas" width="100%" /></a>
+</p>
+
+### [Tecno Casas](https://github.com/DenilsonCR/tecnocasas-cr)
+
+Plataforma inmobiliaria de casas y fincas en Costa Rica, en línea en [tecnocasascr.com](https://tecnocasascr.com). Los visitantes buscan, guardan favoritos, comparan propiedades y contactan a la agencia por WhatsApp, en español o inglés y con precios en colones y dólares. El dueño publica desde un panel privado, y cada push ejecuta las pruebas y despliega a producción.
+
+<img src="https://skillicons.dev/icons?i=laravel,php,mysql,vite,githubactions" alt="Stack de Tecno Casas" />
 
 <table>
   <tr>
