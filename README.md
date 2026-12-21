@@ -73,11 +73,6 @@ Real estate platform for houses and farms in Costa Rica, live at [tecnocasascr.c
       <p>Simulation written in C of the core of an operating system: process creation, scheduling and blocking, memory management and work distribution across several machines, with a live view of the system state.</p>
       <img src="https://skillicons.dev/icons?i=c,linux" alt="OS simulator stack" />
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/CarlosRTRT/Proyecto-Programacion-IV-Restaurante">Restaurant System</a></h3>
-      <p>Team project for the Programming IV course: a restaurant management system built collaboratively and integrated in a central repository.</p>
-      <img src="https://skillicons.dev/icons?i=laravel,php,mysql" alt="Restaurant system stack" />
-    </td>
   </tr>
 </table>
 

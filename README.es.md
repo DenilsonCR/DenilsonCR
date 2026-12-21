@@ -73,11 +73,6 @@ Plataforma inmobiliaria de casas y fincas en Costa Rica, en línea en [tecnocasa
       <p>Simulación en C del corazón de un sistema operativo: creación, planificación y bloqueo de procesos, manejo de memoria y distribución del trabajo entre varias computadoras, con vista en vivo del estado del sistema.</p>
       <img src="https://skillicons.dev/icons?i=c,linux" alt="OS simulator stack" />
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/CarlosRTRT/Proyecto-Programacion-IV-Restaurante">Sistema de Restaurante</a></h3>
-      <p>Proyecto grupal del curso Programación IV: un sistema de gestión de restaurante construido en equipo e integrado en un repositorio central.</p>
-      <img src="https://skillicons.dev/icons?i=laravel,php,mysql" alt="Restaurant system stack" />
-    </td>
   </tr>
 </table>
 
