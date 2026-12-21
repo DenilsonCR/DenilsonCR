@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-globe-en.svg" alt="Denilson Quesada Chaves" width="100%" />
+  <img src="banner-en.svg" alt="Denilson Quesada Chaves" width="100%" />
 </p>
 
 <p align="center">
@@ -7,14 +7,14 @@
 </p>
 
 <p align="center">
-  <a href="https://denilsoncr.github.io/?lang=en"><img src="portfolio-btn-en.svg" alt="Visit my portfolio" height="68" /></a>
+  <a href="https://denilsoncr.github.io/?lang=en"><img src="portfolio-btn-en.svg" alt="Visit my portfolio" height="44" /></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Universidad%20Nacional-Costa%20Rica-1c0a0e?style=flat-square" alt="Universidad Nacional de Costa Rica" />
   <img src="https://img.shields.io/badge/7th%20semester-Systems%20Engineering-dc2626?style=flat-square" alt="7th semester" />
   <img src="https://img.shields.io/badge/Diploma-Application%20Programming-1c0a0e?style=flat-square" alt="Diploma" />
-  <a href="mailto:denilson.dequech@gmail.com"><img src="https://img.shields.io/badge/Email-denilson.dequech%40gmail.com-dc2626?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=denilson.dequech@gmail.com"><img src="https://img.shields.io/badge/Email-denilson.dequech%40gmail.com-dc2626?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ## About me
@@ -89,7 +89,7 @@ Real estate platform for houses and farms in Costa Rica, live at [tecnocasascr.c
 
 ## Contact
 
-Email: [denilson.dequech@gmail.com](mailto:denilson.dequech@gmail.com)
+Email: [denilson.dequech@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=denilson.dequech@gmail.com)
 
 Portfolio: [denilsoncr.github.io](https://denilsoncr.github.io)
 
